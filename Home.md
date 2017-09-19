@@ -1,6 +1,7 @@
 Welcome to the cs5500_Deadline wiki!
 
 Project Outline
+
 1.What are the big tasks that you need to accomplish?
 Since none of us have the management working experience, it is really difficult for us to design a project architecture, beside, we have different technical skills, we need to think about how to work together to use different technical skills.
 
