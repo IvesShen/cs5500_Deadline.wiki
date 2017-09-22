@@ -11,11 +11,11 @@ A pet tracking system. There is a list of functions we want to provide: add a ne
 
 ### 2.What types of technologies are you are going to need to use/learn about?
 
-Language: Java/python/JavaScript
-Web framework: Spring/Django/AngularJS
-Database: MongoDB/MySQL
-API testing: Postman
-Sprint Planning: JIRA
+* Language: Java/python/JavaScript
+* Web framework: Spring/Django/AngularJS
+* Database: MongoDB/MySQL
+* API testing: Postman
+* Sprint Planning: JIRA
 
 ### 3.A high-level architecture of your application (data models and how they will likely interact)
 
