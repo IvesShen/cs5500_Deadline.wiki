@@ -48,4 +48,5 @@ All of us know Java so we will use Spring if we choose Java because it's well ma
 
 Another option is Django. Python is easy to pick up and Django has been used to build production sites like YouTube, Quora, Instagram, and Dropbox. It is also ported completely to python 3 as well which is particularly welcoming.
 
+//???
 If we decide to use Javascript, AngularJS is a no brainer because three of us have used it in our web development assignments and projects and find it pretty solid. It is also MVC-friendly, a design pattern that we intend to follow for this project.
