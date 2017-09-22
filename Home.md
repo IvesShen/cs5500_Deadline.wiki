@@ -20,7 +20,7 @@ We need to provide a pet tracking system and provide an API for it .There is a l
 
 ### 3. A high-level architecture of your application (data models and how they will likely interact)
 
-High-level architecture diagram is uploaded in JIRA.
+High-level architecture diagram link: https://docs.google.com/presentation/d/1qBgsiqBzfDxVFqtyB6V8VPkgcb_UMz_2EpBgeACUyAs/edit#slide=id.p
 
 Data models: Location, Pet, Shelter, Owner
 
