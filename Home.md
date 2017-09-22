@@ -2,14 +2,14 @@ Welcome to the cs5500_Deadline wiki!
 
 Project Outline
 
-### 1.What are the big tasks that you need to accomplish?
+### 1. What are the big tasks that you need to accomplish?
 
 Since none of us have the management working experience, it is really difficult for us to design a project architecture, beside, we have different technical skills, we need to think about how to work together to use different technical skills.
  
 A pet tracking system. There is a list of functions we want to provide: add a new pet, delete a pet, set a pet's location, get the location of a pet, check if a shelter is available and so forth.
 
 
-### 2.What types of technologies are you are going to need to use/learn about?
+### 2. What types of technologies are you are going to need to use/learn about?
 
 * Language: Java/python/JavaScript
 * Web framework: Spring/Django/AngularJS
@@ -17,14 +17,14 @@ A pet tracking system. There is a list of functions we want to provide: add a ne
 * API testing: Postman
 * Sprint Planning: JIRA
 
-### 3.A high-level architecture of your application (data models and how they will likely interact)
+### 3. A high-level architecture of your application (data models and how they will likely interact)
 
 User Interface -> Client Server -> Backend Server -> Database
 	(JS Controller)      (Http protocol)       (Mongoose)
 
 Data models: Location, Pet, Shelter, Owner
 
-### 4.What areas are ambiguous? – What might be open to interpretation?
+### 4. What areas are ambiguous? – What might be open to interpretation?
 
 How to use Github to version control in group project in details and examples?
 The exact choices of technologies are undecided.
@@ -32,12 +32,12 @@ The system design, complete data models are open to interpretation.
 
 
 
-### 5.Any open questions your team has about the project?
+### 5. Any open questions your team has about the project?
 
 How to judge this project? What will be the most important part in the project, and what kind of level should this project reach and the workload?
 
 
-### 6.What web framework are you going to use and why did you choose it? Explain a little bit about your technology choice.
+### 6. What web framework are you going to use and why did you choose it? Explain a little bit about your technology choice.
 
 We reviewed a comparison of web frameworks https://en.m.wikipedia.org/wiki/Comparison_of_web_frameworks
 and found that all of the frameworks should meet the requirements of this project. So there was no issue of some framework being deficient.
