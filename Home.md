@@ -33,7 +33,8 @@ The full set of functionalities and features.
 
 ### 5. Any open questions your team has about the project?
 
-How to judge this project? What will be the most important part in the project, and what kind of level should this project reach and the workload?
+What will be the most important part in the project?
+What kind of level should this project reach and the workload?
 
 
 
