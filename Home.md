@@ -7,7 +7,7 @@
 Since none of us have the management working experience, it is really difficult for us to design a project architecture, beside, we have different technical skills, we need to think about how to work together to use different technical skills.
 */ 
 
-We need to provide a pet tracking system and provide an API for it .There is a list of functions we want to expose: add a new pet, delete a pet, set a pet's location, get the location of a pet, check if a shelter is available and so forth.
+We need to provide a pet tracking system and provide a set of APIs for it .There is a list of functions we want to expose: add a new pet, delete a pet, set a pet's location, get the location of a pet, check if a shelter is available and so forth.
 
 
 ### 2. What types of technologies are you are going to need to use/learn about?
