@@ -25,8 +25,6 @@ High-level architecture diagram link: https://docs.google.com/presentation/d/1qB
 Data models: Location, Pet, Shelter, Owner
 
 ### 4. What areas are ambiguous? – What might be open to interpretation?
-
-How to use Github to version control in group project in details and examples?
 The exact choices of technologies are undecided.
 The detailed system design, complete data models are open to interpretation.
 
