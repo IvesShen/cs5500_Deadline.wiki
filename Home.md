@@ -27,6 +27,7 @@ Data models: Location, Pet, Shelter, Owner
 ### 4. What areas are ambiguous? – What might be open to interpretation?
 The exact choices of technologies are undecided.
 The detailed system design, complete data models are open to interpretation.
+The full set of functionalities and features.
 
 
 
