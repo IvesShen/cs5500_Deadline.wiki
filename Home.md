@@ -1,6 +1,6 @@
-Welcome to the cs5500_Deadline wiki!
+# Welcome to the cs5500_Deadline wiki!
 
-Project Outline
+## Project Outline
 
 ### 1. What are the big tasks that you need to accomplish?
 
