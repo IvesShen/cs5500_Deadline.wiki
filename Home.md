@@ -19,8 +19,7 @@ A pet tracking system. There is a list of functions we want to provide: add a ne
 
 ### 3. A high-level architecture of your application (data models and how they will likely interact)
 
-User Interface -> Client Server -> Backend Server -> Database
-	(JS Controller)      (Http protocol)       (Mongoose)
+High-level architecture diagram is uploaded in JIRA.
 
 Data models: Location, Pet, Shelter, Owner
 
