@@ -33,5 +33,11 @@ How to judge this project? What will be the most important part in the project, 
 
 
 6.What web framework are you going to use and why did you choose it? Explain a little bit about your technology choice.
-AngularJS. Because AngularJS is a JavaScript-based open-source modern and high-efficient front-end web application framework. It has a large number of useful libraries. It is friendly to MVC and it is flexible  with filters.
+We reviewed a comparison of web frameworks https://en.m.wikipedia.org/wiki/Comparison_of_web_frameworks
+and found that all of the frameworks should meet the requirements of this project. So there was no issue of some framework being deficient.
 
+All of us know Java so we will use Spring if we choose Java because it's well matured and has solid community support.
+
+Another option is Django. Python is easy to pick up and Django has been used to build production sites like YouTube, Quora, Instagram, and Dropbox. It is also ported completely to python 3 as well which is particularly welcoming.
+
+If we decide to use Javascript, AngularJS is a no brainer because three of us have used it in our web development assignments and projects and find it pretty solid. It is also MVC-friendly, a design pattern that we intend to follow for this project.
