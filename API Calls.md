@@ -1,5 +1,3 @@
-# API Calls :
-
 ## Pet:
 
 - Add a pet in the database:  
