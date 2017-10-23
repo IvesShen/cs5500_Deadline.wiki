@@ -1,5 +1,7 @@
 ## General information
 
+Unless otherwise stated, the response and request context data is in `json`
+
 - Ping to check that app is working:  
 	any /
 
@@ -9,13 +11,29 @@
 ## Pet:
 
 - Add a pet in the database:  
-	POST /pet
+	POST /pet  
+	Pet information needs to be sent as a json. Possible keys for json are:
+	- name, kind, gender, places, owner, color, gender, breed, all of which are expected to be strings
+	- weight, height, cuteness_level, hungry_level which are numeric and should return a natural number
+	- on parsing
 
 - Find all known pets in the database:  
 	GET /pet/all/
 
-- Find all pets matching search query:  
-	GET /pet/search/{query}
+- Find all pets by kind:  
+	GET /pet/{kind}
+
+- Find all pets by place:  
+	GET /pet/{place}
+
+- Find all pets by color:  
+	GET /pet/{color}
+
+- Find all pets by breed:  
+	GET /pet/{breed}
+
+- Find all pets by gender:  
+	GET /pet/{gender}
 
 - Find a pet by ID (Get all its information):  
 	GET /pet/{petID}
