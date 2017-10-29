@@ -17,6 +17,10 @@ Unless otherwise stated, the response and request context data is in `json`
 	- weight, height, cuteness_level, hungry_level which are numeric and should return a natural number
 	- on parsing
 
+- Update pet information:  
+  PUT /pet/{pet_id}  
+  Updated information has to be in json just as POST /pet call.
+
 - Find all known pets in the database:  
 	GET /pet/all/
 
@@ -38,8 +42,11 @@ Unless otherwise stated, the response and request context data is in `json`
 - Find a pet by ID (Get all its information):  
 	GET /pet/{petID}
 
-- Update pet information:  
-	PUT /pet/{petID}
+- Update pet height:  
+	PUT /pet/{petID}/{new_height}
+
+- Update pet weight:  
+	PUT /pet/{petID}/{new_weight}
 
 - Get pet location history:  
 	GET /pet/{petID}/history
@@ -54,6 +61,13 @@ Unless otherwise stated, the response and request context data is in `json`
 
 - Create a user in the database:  
 	POST /user
+	User information needs to be sent as a json. It must have an email and password  
+	example json: {"email": "abc@xyz.com", "password":"some-secret"}  
+	other json fields can be:  
+	"type" can be:  
+								-  "independent" signifying an independent owner
+								- "employee" signifying shelter employee who has
+								all the information about a shelter
 
 - Delete user by attribute:  
 	DELETE /user/{attribute}
